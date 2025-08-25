@@ -1,0 +1,8 @@
+com\UtilLayer\ConfigReader.class
+com\PageLayer\AllcategoriesPage.class
+com\UtilLayer\ExtentManager.class
+com\PageLayer\RegisterPage.class
+com\UtilLayer\WebDriverManager.class
+com\BaseLayer\Base.class
+com\UtilLayer\Screenshot.class
+com\PageLayer\HomePage.class

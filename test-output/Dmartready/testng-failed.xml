@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="methods" name="Failed suite [Dmartready]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="methods" name="Test(failed)">
+    <classes>
+      <class name="com.TestLayer.RegisterPageTest">
+        <methods>
+          <include name="registerpagetest"/>
+          <include name="startReport"/>
+          <include name="quitBrowser"/>
+          <include name="startTestReport"/>
+          <include name="tearDownReport"/>
+          <include name="initSetup"/>
+          <include name="endReport"/>
+        </methods>
+      </class> <!-- com.TestLayer.RegisterPageTest -->
+      <class name="com.TestLayer.AllcategoriesPageTest">
+        <methods>
+          <include name="startReport"/>
+          <include name="quitBrowser"/>
+          <include name="startTestReport"/>
+          <include name="tearDownReport"/>
+          <include name="initSetup"/>
+          <include name="endReport"/>
+          <include name="allcategoriespagetest"/>
+        </methods>
+      </class> <!-- com.TestLayer.AllcategoriesPageTest -->
+      <class name="com.TestLayer.HomePageTest">
+        <methods>
+          <include name="homepagetest"/>
+          <include name="startReport"/>
+          <include name="quitBrowser"/>
+          <include name="startTestReport"/>
+          <include name="tearDownReport"/>
+          <include name="initSetup"/>
+          <include name="endReport"/>
+        </methods>
+      </class> <!-- com.TestLayer.HomePageTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Dmartready] -->
